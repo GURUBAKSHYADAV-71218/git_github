@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Complete Git Commands Reference</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+        h2 {
+            background: #222;
+            color: #fff;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        ul {
+            background: #fff;
+            padding: 15px 30px;
+            border-radius: 6px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        code {
+            background: #eee;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Complete Git Commands & Their Functionality</h1>
+
+<h2>Repository Setup & Configuration</h2>
+<ul>
+    <li><code>git init</code> – Initialize a new Git repository</li>
+    <li><code>git clone &lt;url&gt;</code> – Clone a remote repository</li>
+    <li><code>git config</code> – Set Git configuration values</li>
+    <li><code>git config --global user.name "name"</code> – Set global username</li>
+    <li><code>git config --global user.email "email"</code> – Set global email</li>
+    <li><code>git config --list</code> – View all configurations</li>
+</ul>
+
+<h2>Working Directory & Staging</h2>
+<ul>
+    <li><code>git status</code> – Show working directory status</li>
+    <li><code>git add &lt;file&gt;</code> – Stage a file</li>
+    <li><code>git add .</code> – Stage all changes</li>
+    <li><code>git restore &lt;file&gt;</code> – Discard file changes</li>
+    <li><code>git restore --staged &lt;file&gt;</code> – Unstage a file</li>
+    <li><code>git rm &lt;file&gt;</code> – Remove a tracked file</li>
+    <li><code>git mv &lt;old&gt; &lt;new&gt;</code> – Rename or move a file</li>
+    <li><code>git clean -f</code> – Remove untracked files</li>
+    <li><code>git clean -fd</code> – Remove untracked files and directories</li>
+</ul>
+
+<h2>Committing & History</h2>
+<ul>
+    <li><code>git commit -m "msg"</code> – Commit staged changes</li>
+    <li><code>git commit --amend</code> – Modify last commit</li>
+    <li><code>git log</code> – Show commit history</li>
+    <li><code>git log --oneline</code> – Compact history view</li>
+    <li><code>git log --graph</code> – Visual commit graph</li>
+    <li><code>git show &lt;commit&gt;</code> – Show commit details</li>
+    <li><code>git blame &lt;file&gt;</code> – Show line-by-line authorship</li>
+</ul>
+
+<h2>Diff & Inspection</h2>
+<ul>
+    <li><code>git diff</code> – Show unstaged changes</li>
+    <li><code>git diff --staged</code> – Show staged changes</li>
+    <li><code>git diff branch1 branch2</code> – Compare branches</li>
+</ul>
+
+<h2>Branching</h2>
+<ul>
+    <li><code>git branch</code> – List branches</li>
+    <li><code>git branch &lt;name&gt;</code> – Create a branch</li>
+    <li><code>git branch -d &lt;name&gt;</code> – Delete a branch</li>
+    <li><code>git branch -m &lt;new&gt;</code> – Rename branch</li>
+    <li><code>git switch &lt;branch&gt;</code> – Switch branches</li>
+    <li><code>git switch -c &lt;branch&gt;</code> – Create and switch branch</li>
+    <li><code>git checkout &lt;branch&gt;</code> – Switch branch (legacy)</li>
+    <li><code>git checkout -b &lt;branch&gt;</code> – Create & switch (legacy)</li>
+</ul>
+
+<h2>Merging & Rebasing</h2>
+<ul>
+    <li><code>git merge &lt;branch&gt;</code> – Merge a branch</li>
+    <li><code>git merge --no-ff</code> – Force merge commit</li>
+    <li><code>git rebase &lt;branch&gt;</code> – Rebase commits</li>
+    <li><code>git rebase -i</code> – Interactive rebase</li>
+    <li><code>git cherry-pick &lt;commit&gt;</code> – Apply specific commit</li>
+</ul>
+
+<h2>Remote Repositories</h2>
+<ul>
+    <li><code>git remote</code> – List remotes</li>
+    <li><code>git remote -v</code> – Show remote URLs</li>
+    <li><code>git remote add &lt;name&gt; &lt;url&gt;</code> – Add remote</li>
+    <li><code>git remote remove &lt;name&gt;</code> – Remove remote</li>
+    <li><code>git fetch</code> – Download changes only</li>
+    <li><code>git pull</code> – Fetch and merge</li>
+    <li><code>git push</code> – Push commits</li>
+    <li><code>git push -u origin &lt;branch&gt;</code> – Set upstream branch</li>
+</ul>
+
+<h2>Stashing</h2>
+<ul>
+    <li><code>git stash</code> – Save uncommitted changes</li>
+    <li><code>git stash list</code> – List stashes</li>
+    <li><code>git stash show</code> – Show stash details</li>
+    <li><code>git stash pop</code> – Apply and delete stash</li>
+    <li><code>git stash apply</code> – Apply stash only</li>
+    <li><code>git stash drop</code> – Delete stash</li>
+    <li><code>git stash clear</code> – Delete all stashes</li>
+</ul>
+
+<h2>Tags & Releases</h2>
+<ul>
+    <li><code>git tag</code> – List tags</li>
+    <li><code>git tag &lt;name&gt;</code> – Create tag</li>
+    <li><code>git tag -a &lt;name&gt;</code> – Annotated tag</li>
+    <li><code>git tag -d &lt;name&gt;</code> – Delete tag</li>
+    <li><code>git push origin &lt;tag&gt;</code> – Push tag</li>
+</ul>
+
+<h2>Undoing & Resetting</h2>
+<ul>
+    <li><code>git reset &lt;file&gt;</code> – Unstage file</li>
+    <li><code>git reset --soft HEAD~1</code> – Undo commit, keep staged</li>
+    <li><code>git reset --mixed HEAD~1</code> – Undo commit, keep changes</li>
+    <li><code>git reset --hard HEAD~1</code> – Undo commit and delete changes</li>
+    <li><code>git revert &lt;commit&gt;</code> – Safely undo commit</li>
+</ul>
+
+<h2>Searching & Debugging</h2>
+<ul>
+    <li><code>git grep &lt;pattern&gt;</code> – Search text in repository</li>
+    <li><code>git bisect</code> – Find bug-introducing commit</li>
+</ul>
+
+<h2>Submodules</h2>
+<ul>
+    <li><code>git submodule add &lt;url&gt;</code> – Add submodule</li>
+    <li><code>git submodule init</code> – Initialize submodules</li>
+    <li><code>git submodule update</code> – Update submodules</li>
+</ul>
+
+<h2>Archive & Export</h2>
+<ul>
+    <li><code>git archive</code> – Create repository archive</li>
+</ul>
+
+<h2>Plumbing / Low-Level Commands</h2>
+<ul>
+    <li><code>git cat-file</code> – Inspect Git objects</li>
+    <li><code>git hash-object</code> – Create object hash</li>
+    <li><code>git ls-tree</code> – List tree contents</li>
+    <li><code>git write-tree</code> – Create tree object</li>
+    <li><code>git commit-tree</code> – Create commit manually</li>
+    <li><code>git rev-parse</code> – Parse revision identifiers</li>
+    <li><code>git reflog</code> – Show reference history</li>
+    <li><code>git fsck</code> – Check repository integrity</li>
+</ul>
+
+<h2>Help & Info</h2>
+<ul>
+    <li><code>git help</code> – Show Git help</li>
+    <li><code>git help &lt;command&gt;</code> – Help for specific command</li>
+    <li><code>git version</code> – Show Git version</li>
+</ul>
+
+</body>
+</html>
